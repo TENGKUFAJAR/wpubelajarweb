@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
+  <title id="title">Ruang Sunyi indie album cover</title>
+  <desc id="description">A minimalist, moody indie album cover showing a cozy room at night, with a warm lamp, a window, and a guitar.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#202b3d"/>
+      <stop offset="1" stop-color="#394052"/>
+    </linearGradient>
+    <linearGradient id="window" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#172235"/>
+      <stop offset="1" stop-color="#38485a"/>
+    </linearGradient>
+    <radialGradient id="lamplight">
+      <stop offset="0" stop-color="#f2bc78" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#f2bc78" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#59443d"/>
+      <stop offset="1" stop-color="#342e35"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#wall)"/>
+  <circle cx="727" cy="493" r="345" fill="url(#lamplight)"/>
+  <path d="M0 750h1024v274H0z" fill="url(#floor)"/>
+  <path d="M92 124h352v389H92z" fill="#121d2b" stroke="#b48a68" stroke-width="12"/>
+  <path d="M110 142h316v353H110z" fill="url(#window)"/>
+  <path d="M110 334h316M268 142v353" stroke="#b48a68" stroke-width="10" opacity=".78"/>
+  <circle cx="163" cy="203" r="4" fill="#f1d8ae"/>
+  <circle cx="355" cy="251" r="5" fill="#f1d8ae"/>
+  <circle cx="211" cy="286" r="3" fill="#f1d8ae"/>
+  <circle cx="385" cy="181" r="3" fill="#f1d8ae"/>
+  <path d="M470 717V402h370v315" fill="#28303c" stroke="#171e2b" stroke-width="13"/>
+  <path d="M445 718h422v45H445z" fill="#775947"/>
+  <path d="M475 762v106M839 762v106" stroke="#42363a" stroke-width="19"/>
+  <path d="M500 650c0-46 37-83 83-83h180c46 0 83 37 83 83v68H500z" fill="#8b6656"/>
+  <path d="M492 649c0-40 31-73 71-73h198c40 0 71 33 71 73v37H492z" fill="#a77c66"/>
+  <path d="M518 671c62 19 263 18 305 0v48H518z" fill="#624e4a"/>
+  <path d="M605 409h124l45 171H562z" fill="#c99a68"/>
+  <path d="M591 570h152l20 18H571z" fill="#795c4c"/>
+  <path d="M645 389h45l-10 26h-25z" fill="#d8b17f"/>
+  <path d="M665 413v157" stroke="#b58558" stroke-width="8"/>
+  <path d="M535 320c0-23 18-41 41-41h182c23 0 41 18 41 41v22H535z" fill="#c49362"/>
+  <path d="M534 338h267l-22 51H556z" fill="#a77852"/>
+  <path d="M564 323c35 11 174 11 207 0" fill="none" stroke="#f2d1a0" stroke-width="8" opacity=".8"/>
+  <path d="M666 589v89" stroke="#b3835b" stroke-width="9"/>
+  <path d="M634 679h65" stroke="#b3835b" stroke-width="10" stroke-linecap="round"/>
+  <path d="M392 804c0-34 26-59 60-59 26 0 45 17 45 41 0 14-7 28-17 37 14 9 23 25 23 44 0 32-26 56-59 56-34 0-60-26-60-60 0-18 7-35 20-46-13-2-22-5-22-13z" fill="#b78156"/>
+  <circle cx="452" cy="815" r="13" fill="#473c3c"/>
+  <path d="M450 760v158M467 777v120M482 790v98" stroke="#ead1a8" stroke-width="3" opacity=".8"/>
+  <path d="M0 940c196-40 344-18 514 12s343 26 510-9v81H0z" fill="#24232c" opacity=".65"/>
+  <text x="78" y="850" fill="#f1e7d8" font-family="Georgia, serif" font-size="68" letter-spacing="12">RUANG</text>
+  <text x="78" y="919" fill="#f1e7d8" font-family="Georgia, serif" font-size="68" letter-spacing="12">SUNYI</text>
+  <path d="M80 947h230" stroke="#d3a776" stroke-width="3" opacity=".8"/>
+</svg>

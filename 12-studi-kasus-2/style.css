@@ -1,0 +1,307 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    color-scheme: light;
+    --ink: #202a35;
+    --muted: #64717c;
+    --accent: #06b6d4;
+    --accent-dark: #087f98;
+    --paper: #ffffff;
+    --page: #f5f7f8;
+    --line: #e4eaed;
+}
+
+body {
+    background: var(--page);
+    color: var(--ink);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.site-header {
+    padding: 64px 20px 46px;
+    text-align: center;
+}
+
+.eyebrow {
+    color: var(--accent-dark);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.site-header h1 {
+    margin: 8px 0 0;
+    font-size: 64px;
+    letter-spacing: -3px;
+    line-height: 1.15;
+}
+
+.tagline {
+    margin: 12px 0 18px;
+    color: var(--muted);
+}
+
+.genre-list {
+    list-style: none;
+}
+
+.genre-list li {
+    display: inline-block;
+    margin: 5px 4px;
+    padding: 5px 14px;
+    border: 1px solid #b9e8ef;
+    border-radius: 999px;
+    background: #e8faff;
+    color: #176678;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.profile-card,
+.stats-section,
+.discography-section,
+.social-section {
+    width: 90%;
+    max-width: 1000px;
+    margin-right: auto;
+    margin-left: auto;
+    text-align: center;
+}
+
+.profile-card {
+    margin-bottom: 56px;
+    padding: 36px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: var(--paper);
+    box-shadow: 0 8px 28px rgba(32, 52, 65, 0.08);
+}
+
+.artist-photo {
+    display: inline-block;
+    width: 220px;
+    height: 220px;
+    margin: 0 0 22px;
+    border: 7px solid var(--accent);
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 27%;
+    vertical-align: middle;
+}
+
+.profile-copy {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+h2 {
+    margin: 5px 0 14px;
+    font-size: 30px;
+    line-height: 1.3;
+}
+
+.profile-copy > p:not(.eyebrow) {
+    margin: 12px auto 0;
+    color: var(--muted);
+    text-align: left;
+}
+
+.stats-section {
+    margin-bottom: 62px;
+}
+
+.stats-list {
+    margin-top: 24px;
+    text-align: center;
+}
+
+.stat-card {
+    display: inline-block;
+    width: 29%;
+    min-width: 190px;
+    margin: 8px;
+    padding: 22px 16px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--paper);
+    box-shadow: 0 4px 14px rgba(32, 52, 65, 0.06);
+    vertical-align: top;
+}
+
+.stat-card strong,
+.stat-card span {
+    display: block;
+}
+
+.stat-card strong {
+    color: var(--accent-dark);
+    font-size: 29px;
+    line-height: 1.3;
+}
+
+.stat-card span {
+    margin-top: 5px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.discography-section {
+    max-width: 1120px;
+    margin-bottom: 62px;
+}
+
+.album-list {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.album-card {
+    display: inline-block;
+    width: 30%;
+    min-width: 250px;
+    max-width: 320px;
+    margin: 10px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--paper);
+    box-shadow: 0 5px 18px rgba(32, 52, 65, 0.08);
+    text-align: left;
+    vertical-align: top;
+}
+
+.album-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.album-copy {
+    padding: 20px;
+}
+
+.album-year {
+    color: var(--accent-dark);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.album-card h3 {
+    min-height: 58px;
+    margin: 7px 0 16px;
+    font-size: 19px;
+    line-height: 1.5;
+}
+
+.button {
+    display: inline-block;
+    margin: 6px;
+    padding: 10px 20px;
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    background: var(--accent);
+    color: #08333d;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+.button:hover,
+.button:focus-visible {
+    border-color: var(--accent-dark);
+    background: var(--accent-dark);
+    color: #ffffff;
+}
+
+.button-small {
+    margin: 0;
+    padding: 8px 16px;
+    font-size: 13px;
+}
+
+.social-section {
+    margin-bottom: 58px;
+    padding: 34px 20px;
+    border: 1px solid #d6edf0;
+    border-radius: 18px;
+    background: #eaf9fb;
+}
+
+.social-links {
+    margin-top: 15px;
+}
+
+.site-footer {
+    padding: 24px 16px;
+    border-top: 1px solid var(--line);
+    background: var(--paper);
+    color: var(--muted);
+    font-size: 14px;
+    text-align: center;
+}
+
+.site-footer a {
+    color: var(--accent-dark);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+    text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+    .site-header {
+        padding: 46px 16px 34px;
+    }
+
+    .site-header h1 {
+        font-size: 52px;
+    }
+
+    .profile-card {
+        padding: 26px 22px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .stat-card {
+        width: 42%;
+        min-width: 150px;
+        margin: 6px;
+    }
+
+    .album-card {
+        width: 44%;
+        min-width: 220px;
+        margin: 8px;
+    }
+}
+
+@media (max-width: 520px) {
+    .stat-card,
+    .album-card {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .profile-copy > p:not(.eyebrow) {
+        text-align: left;
+    }
+
+    .social-section {
+        padding: 28px 14px;
+    }
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
+  <title id="title">Kota Setelah Hujan indie album cover</title>
+  <desc id="description">A dreamy, minimal night city scene in blue tones, with reflected lights, falling rain, and one glowing window.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#182b3d"/>
+      <stop offset="1" stop-color="#426477"/>
+    </linearGradient>
+    <linearGradient id="street" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#526d78"/>
+      <stop offset="1" stop-color="#243442"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#night)"/>
+  <circle cx="771" cy="220" r="99" fill="#e2c598" opacity=".88"/>
+  <path d="M0 543h1024v481H0z" fill="url(#street)"/>
+  <path d="M0 404h170v328H0z" fill="#233545"/>
+  <path d="M173 328h202v414H173z" fill="#293d4d"/>
+  <path d="M704 354h170v382H704z" fill="#263b4b"/>
+  <path d="M873 460h151v278H873z" fill="#1e3344"/>
+  <path d="M0 390l84-54 86 55M177 317l101-66 94 72M702 344l83-64 91 67M870 451l74-48 80 61" fill="#314959"/>
+  <g fill="#e1c28e" opacity=".77">
+    <rect x="34" y="448" width="30" height="51"/><rect x="108" y="448" width="28" height="51"/>
+    <rect x="206" y="372" width="34" height="54"/><rect x="302" y="372" width="35" height="54"/>
+    <rect x="731" y="405" width="35" height="53"/><rect x="817" y="405" width="31" height="53"/>
+    <rect x="901" y="505" width="30" height="48"/><rect x="964" y="505" width="31" height="48"/>
+  </g>
+  <rect x="464" y="425" width="108" height="201" rx="3" fill="#edc58b"/>
+  <rect x="477" y="440" width="82" height="171" fill="#f3d9a8"/>
+  <path d="M0 759c198-30 330-14 495 0 198 18 347 1 529-20v285H0z" fill="#202f3b" opacity=".79"/>
+  <path d="M492 628l-91 396h220l-92-396z" fill="#e4bd7f" opacity=".19"/>
+  <path d="M505 645l-19 119M543 659l30 166M485 793l-22 98M562 857l18 94M501 933l-7 91" stroke="#e8c68b" stroke-width="10" stroke-linecap="round" opacity=".69"/>
+  <g stroke="#c3d6dc" stroke-width="4" stroke-linecap="round" opacity=".5">
+    <path d="M126 184l-19 57M249 112l-19 63M394 223l-18 55M620 125l-20 61M925 295l-18 57M339 512l-18 56M646 282l-18 54M810 560l-17 52M83 621l-17 52"/>
+  </g>
+  <text x="72" y="111" fill="#dbe4df" font-family="Georgia, serif" font-size="25" letter-spacing="8">CATATAN DI TENGAH MALAM</text>
+  <text x="72" y="883" fill="#f1e8d6" font-family="Georgia, serif" font-size="57" letter-spacing="5">KOTA SETELAH</text>
+  <text x="72" y="951" fill="#f1e8d6" font-family="Georgia, serif" font-size="57" letter-spacing="5">HUJAN</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
+  <title id="title">Sebelum Senja indie album cover</title>
+  <desc id="description">A minimalist indie album cover of a lone figure watching a dusty rose sunset over quiet hills.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#65536d"/>
+      <stop offset=".54" stop-color="#cc8a83"/>
+      <stop offset="1" stop-color="#e4b28b"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#594657"/>
+      <stop offset="1" stop-color="#342f43"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#sky)"/>
+  <circle cx="711" cy="388" r="151" fill="#f3d0a6" opacity=".83"/>
+  <path d="M0 611c145-89 262-83 401-22 118 52 229 22 357-42 97-48 178-53 266-15v492H0z" fill="#7b5862"/>
+  <path d="M0 696c156-92 295-40 423 13 143 59 257 30 380-34 83-44 157-45 221-15v364H0z" fill="url(#hill)"/>
+  <path d="M0 824c145-38 263-28 387 20 154 60 286 54 421 3 82-31 152-29 216-9v186H0z" fill="#292b3d"/>
+  <path d="M0 877c194-11 300 30 421 62 175 47 360 17 603-27v112H0z" fill="#222536"/>
+  <path d="M512 626c-26 0-47 21-47 47v109l-34 74h162l-34-74V673c0-26-21-47-47-47z" fill="#252634"/>
+  <circle cx="512" cy="606" r="34" fill="#252634"/>
+  <path d="M466 711l-68 86M558 711l68 86" stroke="#252634" stroke-width="24" stroke-linecap="round"/>
+  <path d="M424 856l-13 68M600 856l14 68" stroke="#252634" stroke-width="22" stroke-linecap="round"/>
+  <text x="79" y="130" fill="#fff0db" font-family="Georgia, serif" font-size="29" letter-spacing="9">SEBUAH PERJALANAN KECIL</text>
+  <text x="78" y="922" fill="#f4e3d3" font-family="Georgia, serif" font-size="67" letter-spacing="8">SEBELUM</text>
+  <text x="78" y="987" fill="#f4e3d3" font-family="Georgia, serif" font-size="67" letter-spacing="8">SENJA</text>
+</svg>
